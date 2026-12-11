@@ -24,6 +24,7 @@ The project is organized into separate folders based on days to make the tasks e
 | DAY 12 | Day 12 frontend and Node.js/Docker practice |
 | DAY 13 | PulseWorks full-stack team task workspace (React, Express, MongoDB, and Socket.IO) |
 | DAY 14 | Node.js calculator, Jest tests, and an Express server example |
+| DAY 15 | PulseWorks RAG application with Gemini embeddings and Pinecone retrieval |
 
 ## Technologies Used
 - HTML
